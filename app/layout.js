@@ -6,7 +6,9 @@ export const metadata = {
   title: { default: "Estate Platform", template: "%s" },
   description:
     "Branded real estate websites and property management for dealers.",
-  google: "J6ODqO2dtrCfc4rRc-3zCr4DyCah8APbGAFOdmNeEi0",
+  verification: {
+    google: "J6ODqO2dtrCfc4rRc-3zCr4DyCah8APbGAFOdmNeEi0",
+  },
 };
 
 export const viewport = { width: "device-width", initialScale: 1 };
